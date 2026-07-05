@@ -7,22 +7,22 @@ Files added:
 
 Run locally:
 
-1. Create a virtual environment:
+1. Create a virtual environment (recommended name: `.venv`):
 
 ```
-python -m venv venv
+python -m venv .venv
 ```
 
-2. Install dependencies into the venv:
+2. Install dependencies into the virtual environment:
 
 ```
-venv\\Scripts\\python -m pip install -r requirements.txt
+.venv\\Scripts\\python -m pip install -r requirements.txt
 ```
 
 3. Start the app:
 
 ```
-venv\\Scripts\\python app.py
+.venv\\Scripts\\python app.py
 ```
 
 ## Cool Terms

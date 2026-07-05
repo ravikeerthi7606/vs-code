@@ -25,5 +25,7 @@ def index() -> str:
 
 
 if __name__ == '__main__':
-    # Start the development server (do not use in production).
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    # Start the development server. Do not enable `debug` in production.
+    # To enable the interactive debugger during development, set the
+    # environment variable `FLASK_DEBUG=1` or run via the Flask CLI.
+    app.run(host='0.0.0.0', port=5000, debug=False)
